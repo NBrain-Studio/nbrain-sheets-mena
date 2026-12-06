@@ -1,0 +1,16 @@
+NBrain Excel LAMBDA named functions (Formulas > Name Manager > New)
+
+Name: NBRAIN_VAT
+Refers to:
+=LAMBDA(net,cc,LET(c,UPPER(cc),r,SWITCH(c,"SA",0.15,"EG",0.14,"AE",0.05,"BH",0.1,"OM",0.05,"JO",0.16,"MA",0.2,"TN",0.19,NA()),d,IF(OR(c="BH",c="OM",c="JO",c="TN"),3,2),ROUND(net*r,d)))
+
+Name: NBRAIN_GROSS
+Refers to:
+=LAMBDA(net,cc,net+NBRAIN_VAT(net,cc))
+
+Name: NBRAIN_SA_VAT_ID_OK
+Refers to:
+=LAMBDA(v,AND(LEN(v)=15,LEFT(v,1)="3",RIGHT(v,1)="3",ISNUMBER(--v)))
+
+Note: Excel stores numbers as binary floating point, so ROUND can differ from exact decimal arithmetic on rare
+half-cent boundaries. For audited invoices use NBRAIN_VAT in Google Sheets (integer minor units) or the NBrain SDKs.

@@ -1,0 +1,2462 @@
+[
+ {
+  "amount": "0",
+  "code": "SAR",
+  "ar": "فقط صفر ريال سعودي لا غير",
+  "en": "Zero Saudi Riyals Only"
+ },
+ {
+  "amount": "1",
+  "code": "SAR",
+  "ar": "فقط ريال سعودي واحد لا غير",
+  "en": "One Saudi Riyal Only"
+ },
+ {
+  "amount": "2",
+  "code": "SAR",
+  "ar": "فقط ريالان سعوديان لا غير",
+  "en": "Two Saudi Riyals Only"
+ },
+ {
+  "amount": "3",
+  "code": "SAR",
+  "ar": "فقط ثلاثة ريالات سعودية لا غير",
+  "en": "Three Saudi Riyals Only"
+ },
+ {
+  "amount": "10",
+  "code": "SAR",
+  "ar": "فقط عشرة ريالات سعودية لا غير",
+  "en": "Ten Saudi Riyals Only"
+ },
+ {
+  "amount": "11",
+  "code": "SAR",
+  "ar": "فقط أحد عشر ريالًا سعوديًا لا غير",
+  "en": "Eleven Saudi Riyals Only"
+ },
+ {
+  "amount": "12",
+  "code": "SAR",
+  "ar": "فقط اثنا عشر ريالًا سعوديًا لا غير",
+  "en": "Twelve Saudi Riyals Only"
+ },
+ {
+  "amount": "13",
+  "code": "SAR",
+  "ar": "فقط ثلاثة عشر ريالًا سعوديًا لا غير",
+  "en": "Thirteen Saudi Riyals Only"
+ },
+ {
+  "amount": "18",
+  "code": "SAR",
+  "ar": "فقط ثمانية عشر ريالًا سعوديًا لا غير",
+  "en": "Eighteen Saudi Riyals Only"
+ },
+ {
+  "amount": "21",
+  "code": "SAR",
+  "ar": "فقط واحد وعشرون ريالًا سعوديًا لا غير",
+  "en": "Twenty-One Saudi Riyals Only"
+ },
+ {
+  "amount": "22",
+  "code": "SAR",
+  "ar": "فقط اثنان وعشرون ريالًا سعوديًا لا غير",
+  "en": "Twenty-Two Saudi Riyals Only"
+ },
+ {
+  "amount": "99",
+  "code": "SAR",
+  "ar": "فقط تسعة وتسعون ريالًا سعوديًا لا غير",
+  "en": "Ninety-Nine Saudi Riyals Only"
+ },
+ {
+  "amount": "100",
+  "code": "SAR",
+  "ar": "فقط مائة ريال سعودي لا غير",
+  "en": "One Hundred Saudi Riyals Only"
+ },
+ {
+  "amount": "101",
+  "code": "SAR",
+  "ar": "فقط مائة وواحد ريال سعودي لا غير",
+  "en": "One Hundred One Saudi Riyals Only"
+ },
+ {
+  "amount": "102",
+  "code": "SAR",
+  "ar": "فقط مائة واثنان ريال سعودي لا غير",
+  "en": "One Hundred Two Saudi Riyals Only"
+ },
+ {
+  "amount": "200",
+  "code": "SAR",
+  "ar": "فقط مائتا ريال سعودي لا غير",
+  "en": "Two Hundred Saudi Riyals Only"
+ },
+ {
+  "amount": "300",
+  "code": "SAR",
+  "ar": "فقط ثلاثمائة ريال سعودي لا غير",
+  "en": "Three Hundred Saudi Riyals Only"
+ },
+ {
+  "amount": "1000",
+  "code": "SAR",
+  "ar": "فقط ألف ريال سعودي لا غير",
+  "en": "One Thousand Saudi Riyals Only"
+ },
+ {
+  "amount": "1002",
+  "code": "SAR",
+  "ar": "فقط ألف واثنان ريال سعودي لا غير",
+  "en": "One Thousand Two Saudi Riyals Only"
+ },
+ {
+  "amount": "2000",
+  "code": "SAR",
+  "ar": "فقط ألفا ريال سعودي لا غير",
+  "en": "Two Thousand Saudi Riyals Only"
+ },
+ {
+  "amount": "3000",
+  "code": "SAR",
+  "ar": "فقط ثلاثة آلاف ريال سعودي لا غير",
+  "en": "Three Thousand Saudi Riyals Only"
+ },
+ {
+  "amount": "11000",
+  "code": "SAR",
+  "ar": "فقط أحد عشر ألف ريال سعودي لا غير",
+  "en": "Eleven Thousand Saudi Riyals Only"
+ },
+ {
+  "amount": "13000",
+  "code": "SAR",
+  "ar": "فقط ثلاثة عشر ألف ريال سعودي لا غير",
+  "en": "Thirteen Thousand Saudi Riyals Only"
+ },
+ {
+  "amount": "100000",
+  "code": "SAR",
+  "ar": "فقط مائة ألف ريال سعودي لا غير",
+  "en": "One Hundred Thousand Saudi Riyals Only"
+ },
+ {
+  "amount": "200000",
+  "code": "SAR",
+  "ar": "فقط مائتا ألف ريال سعودي لا غير",
+  "en": "Two Hundred Thousand Saudi Riyals Only"
+ },
+ {
+  "amount": "250000",
+  "code": "SAR",
+  "ar": "فقط مائتان وخمسون ألف ريال سعودي لا غير",
+  "en": "Two Hundred Fifty Thousand Saudi Riyals Only"
+ },
+ {
+  "amount": "1000000",
+  "code": "SAR",
+  "ar": "فقط مليون ريال سعودي لا غير",
+  "en": "One Million Saudi Riyals Only"
+ },
+ {
+  "amount": "1002000",
+  "code": "SAR",
+  "ar": "فقط مليون وألفا ريال سعودي لا غير",
+  "en": "One Million Two Thousand Saudi Riyals Only"
+ },
+ {
+  "amount": "2000000",
+  "code": "SAR",
+  "ar": "فقط مليونا ريال سعودي لا غير",
+  "en": "Two Million Saudi Riyals Only"
+ },
+ {
+  "amount": "3250000.75",
+  "code": "SAR",
+  "ar": "فقط ثلاثة ملايين ومائتان وخمسون ألف ريال سعودي وخمس وسبعون هللةً لا غير",
+  "en": "Three Million Two Hundred Fifty Thousand Saudi Riyals and Seventy-Five Halalas Only"
+ },
+ {
+  "amount": "1150.50",
+  "code": "SAR",
+  "ar": "فقط ألف ومائة وخمسون ريالًا سعوديًا وخمسون هللةً لا غير",
+  "en": "One Thousand One Hundred Fifty Saudi Riyals and Fifty Halalas Only"
+ },
+ {
+  "amount": "99.995",
+  "code": "SAR",
+  "ar": "فقط مائة ريال سعودي لا غير",
+  "en": "One Hundred Saudi Riyals Only"
+ },
+ {
+  "amount": "0.05",
+  "code": "SAR",
+  "ar": "فقط خمس هللات لا غير",
+  "en": "Five Halalas Only"
+ },
+ {
+  "amount": "0.5",
+  "code": "SAR",
+  "ar": "فقط خمسون هللةً لا غير",
+  "en": "Fifty Halalas Only"
+ },
+ {
+  "amount": "0.001",
+  "code": "SAR",
+  "ar": "فقط صفر ريال سعودي لا غير",
+  "en": "Zero Saudi Riyals Only"
+ },
+ {
+  "amount": "0.018",
+  "code": "SAR",
+  "ar": "فقط هللتان لا غير",
+  "en": "Two Halalas Only"
+ },
+ {
+  "amount": "13.13",
+  "code": "SAR",
+  "ar": "فقط ثلاثة عشر ريالًا سعوديًا وثلاث عشرة هللةً لا غير",
+  "en": "Thirteen Saudi Riyals and Thirteen Halalas Only"
+ },
+ {
+  "amount": "21.21",
+  "code": "SAR",
+  "ar": "فقط واحد وعشرون ريالًا سعوديًا وإحدى وعشرون هللةً لا غير",
+  "en": "Twenty-One Saudi Riyals and Twenty-One Halalas Only"
+ },
+ {
+  "amount": "1202.900",
+  "code": "SAR",
+  "ar": "فقط ألف ومائتان واثنان ريال سعودي وتسعون هللةً لا غير",
+  "en": "One Thousand Two Hundred Two Saudi Riyals and Ninety Halalas Only"
+ },
+ {
+  "amount": "987654321098.765",
+  "code": "SAR",
+  "ar": "فقط تسعمائة وسبعة وثمانون مليارًا وستمائة وأربعة وخمسون مليونًا وثلاثمائة وواحد وعشرون ألفًا وثمانية وتسعون ريالًا سعوديًا وسبع وسبعون هللةً لا غير",
+  "en": "Nine Hundred Eighty-Seven Billion Six Hundred Fifty-Four Million Three Hundred Twenty-One Thousand Ninety-Eight Saudi Riyals and Seventy-Seven Halalas Only"
+ },
+ {
+  "amount": "999999999999.99",
+  "code": "SAR",
+  "ar": "فقط تسعمائة وتسعة وتسعون مليارًا وتسعمائة وتسعة وتسعون مليونًا وتسعمائة وتسعة وتسعون ألفًا وتسعمائة وتسعة وتسعون ريالًا سعوديًا وتسع وتسعون هللةً لا غير",
+  "en": "Nine Hundred Ninety-Nine Billion Nine Hundred Ninety-Nine Million Nine Hundred Ninety-Nine Thousand Nine Hundred Ninety-Nine Saudi Riyals and Ninety-Nine Halalas Only"
+ },
+ {
+  "amount": "0",
+  "code": "EGP",
+  "ar": "فقط صفر جنيه مصري لا غير",
+  "en": "Zero Egyptian Pounds Only"
+ },
+ {
+  "amount": "1",
+  "code": "EGP",
+  "ar": "فقط جنيه مصري واحد لا غير",
+  "en": "One Egyptian Pound Only"
+ },
+ {
+  "amount": "2",
+  "code": "EGP",
+  "ar": "فقط جنيهان مصريان لا غير",
+  "en": "Two Egyptian Pounds Only"
+ },
+ {
+  "amount": "3",
+  "code": "EGP",
+  "ar": "فقط ثلاثة جنيهات مصرية لا غير",
+  "en": "Three Egyptian Pounds Only"
+ },
+ {
+  "amount": "10",
+  "code": "EGP",
+  "ar": "فقط عشرة جنيهات مصرية لا غير",
+  "en": "Ten Egyptian Pounds Only"
+ },
+ {
+  "amount": "11",
+  "code": "EGP",
+  "ar": "فقط أحد عشر جنيهًا مصريًا لا غير",
+  "en": "Eleven Egyptian Pounds Only"
+ },
+ {
+  "amount": "12",
+  "code": "EGP",
+  "ar": "فقط اثنا عشر جنيهًا مصريًا لا غير",
+  "en": "Twelve Egyptian Pounds Only"
+ },
+ {
+  "amount": "13",
+  "code": "EGP",
+  "ar": "فقط ثلاثة عشر جنيهًا مصريًا لا غير",
+  "en": "Thirteen Egyptian Pounds Only"
+ },
+ {
+  "amount": "18",
+  "code": "EGP",
+  "ar": "فقط ثمانية عشر جنيهًا مصريًا لا غير",
+  "en": "Eighteen Egyptian Pounds Only"
+ },
+ {
+  "amount": "21",
+  "code": "EGP",
+  "ar": "فقط واحد وعشرون جنيهًا مصريًا لا غير",
+  "en": "Twenty-One Egyptian Pounds Only"
+ },
+ {
+  "amount": "22",
+  "code": "EGP",
+  "ar": "فقط اثنان وعشرون جنيهًا مصريًا لا غير",
+  "en": "Twenty-Two Egyptian Pounds Only"
+ },
+ {
+  "amount": "99",
+  "code": "EGP",
+  "ar": "فقط تسعة وتسعون جنيهًا مصريًا لا غير",
+  "en": "Ninety-Nine Egyptian Pounds Only"
+ },
+ {
+  "amount": "100",
+  "code": "EGP",
+  "ar": "فقط مائة جنيه مصري لا غير",
+  "en": "One Hundred Egyptian Pounds Only"
+ },
+ {
+  "amount": "101",
+  "code": "EGP",
+  "ar": "فقط مائة وواحد جنيه مصري لا غير",
+  "en": "One Hundred One Egyptian Pounds Only"
+ },
+ {
+  "amount": "102",
+  "code": "EGP",
+  "ar": "فقط مائة واثنان جنيه مصري لا غير",
+  "en": "One Hundred Two Egyptian Pounds Only"
+ },
+ {
+  "amount": "200",
+  "code": "EGP",
+  "ar": "فقط مائتا جنيه مصري لا غير",
+  "en": "Two Hundred Egyptian Pounds Only"
+ },
+ {
+  "amount": "300",
+  "code": "EGP",
+  "ar": "فقط ثلاثمائة جنيه مصري لا غير",
+  "en": "Three Hundred Egyptian Pounds Only"
+ },
+ {
+  "amount": "1000",
+  "code": "EGP",
+  "ar": "فقط ألف جنيه مصري لا غير",
+  "en": "One Thousand Egyptian Pounds Only"
+ },
+ {
+  "amount": "1002",
+  "code": "EGP",
+  "ar": "فقط ألف واثنان جنيه مصري لا غير",
+  "en": "One Thousand Two Egyptian Pounds Only"
+ },
+ {
+  "amount": "2000",
+  "code": "EGP",
+  "ar": "فقط ألفا جنيه مصري لا غير",
+  "en": "Two Thousand Egyptian Pounds Only"
+ },
+ {
+  "amount": "3000",
+  "code": "EGP",
+  "ar": "فقط ثلاثة آلاف جنيه مصري لا غير",
+  "en": "Three Thousand Egyptian Pounds Only"
+ },
+ {
+  "amount": "11000",
+  "code": "EGP",
+  "ar": "فقط أحد عشر ألف جنيه مصري لا غير",
+  "en": "Eleven Thousand Egyptian Pounds Only"
+ },
+ {
+  "amount": "13000",
+  "code": "EGP",
+  "ar": "فقط ثلاثة عشر ألف جنيه مصري لا غير",
+  "en": "Thirteen Thousand Egyptian Pounds Only"
+ },
+ {
+  "amount": "100000",
+  "code": "EGP",
+  "ar": "فقط مائة ألف جنيه مصري لا غير",
+  "en": "One Hundred Thousand Egyptian Pounds Only"
+ },
+ {
+  "amount": "200000",
+  "code": "EGP",
+  "ar": "فقط مائتا ألف جنيه مصري لا غير",
+  "en": "Two Hundred Thousand Egyptian Pounds Only"
+ },
+ {
+  "amount": "250000",
+  "code": "EGP",
+  "ar": "فقط مائتان وخمسون ألف جنيه مصري لا غير",
+  "en": "Two Hundred Fifty Thousand Egyptian Pounds Only"
+ },
+ {
+  "amount": "1000000",
+  "code": "EGP",
+  "ar": "فقط مليون جنيه مصري لا غير",
+  "en": "One Million Egyptian Pounds Only"
+ },
+ {
+  "amount": "1002000",
+  "code": "EGP",
+  "ar": "فقط مليون وألفا جنيه مصري لا غير",
+  "en": "One Million Two Thousand Egyptian Pounds Only"
+ },
+ {
+  "amount": "2000000",
+  "code": "EGP",
+  "ar": "فقط مليونا جنيه مصري لا غير",
+  "en": "Two Million Egyptian Pounds Only"
+ },
+ {
+  "amount": "3250000.75",
+  "code": "EGP",
+  "ar": "فقط ثلاثة ملايين ومائتان وخمسون ألف جنيه مصري وخمسة وسبعون قرشًا لا غير",
+  "en": "Three Million Two Hundred Fifty Thousand Egyptian Pounds and Seventy-Five Piastres Only"
+ },
+ {
+  "amount": "1150.50",
+  "code": "EGP",
+  "ar": "فقط ألف ومائة وخمسون جنيهًا مصريًا وخمسون قرشًا لا غير",
+  "en": "One Thousand One Hundred Fifty Egyptian Pounds and Fifty Piastres Only"
+ },
+ {
+  "amount": "99.995",
+  "code": "EGP",
+  "ar": "فقط مائة جنيه مصري لا غير",
+  "en": "One Hundred Egyptian Pounds Only"
+ },
+ {
+  "amount": "0.05",
+  "code": "EGP",
+  "ar": "فقط خمسة قروش لا غير",
+  "en": "Five Piastres Only"
+ },
+ {
+  "amount": "0.5",
+  "code": "EGP",
+  "ar": "فقط خمسون قرشًا لا غير",
+  "en": "Fifty Piastres Only"
+ },
+ {
+  "amount": "0.001",
+  "code": "EGP",
+  "ar": "فقط صفر جنيه مصري لا غير",
+  "en": "Zero Egyptian Pounds Only"
+ },
+ {
+  "amount": "0.018",
+  "code": "EGP",
+  "ar": "فقط قرشان لا غير",
+  "en": "Two Piastres Only"
+ },
+ {
+  "amount": "13.13",
+  "code": "EGP",
+  "ar": "فقط ثلاثة عشر جنيهًا مصريًا وثلاثة عشر قرشًا لا غير",
+  "en": "Thirteen Egyptian Pounds and Thirteen Piastres Only"
+ },
+ {
+  "amount": "21.21",
+  "code": "EGP",
+  "ar": "فقط واحد وعشرون جنيهًا مصريًا وواحد وعشرون قرشًا لا غير",
+  "en": "Twenty-One Egyptian Pounds and Twenty-One Piastres Only"
+ },
+ {
+  "amount": "1202.900",
+  "code": "EGP",
+  "ar": "فقط ألف ومائتان واثنان جنيه مصري وتسعون قرشًا لا غير",
+  "en": "One Thousand Two Hundred Two Egyptian Pounds and Ninety Piastres Only"
+ },
+ {
+  "amount": "987654321098.765",
+  "code": "EGP",
+  "ar": "فقط تسعمائة وسبعة وثمانون مليارًا وستمائة وأربعة وخمسون مليونًا وثلاثمائة وواحد وعشرون ألفًا وثمانية وتسعون جنيهًا مصريًا وسبعة وسبعون قرشًا لا غير",
+  "en": "Nine Hundred Eighty-Seven Billion Six Hundred Fifty-Four Million Three Hundred Twenty-One Thousand Ninety-Eight Egyptian Pounds and Seventy-Seven Piastres Only"
+ },
+ {
+  "amount": "999999999999.99",
+  "code": "EGP",
+  "ar": "فقط تسعمائة وتسعة وتسعون مليارًا وتسعمائة وتسعة وتسعون مليونًا وتسعمائة وتسعة وتسعون ألفًا وتسعمائة وتسعة وتسعون جنيهًا مصريًا وتسعة وتسعون قرشًا لا غير",
+  "en": "Nine Hundred Ninety-Nine Billion Nine Hundred Ninety-Nine Million Nine Hundred Ninety-Nine Thousand Nine Hundred Ninety-Nine Egyptian Pounds and Ninety-Nine Piastres Only"
+ },
+ {
+  "amount": "0",
+  "code": "AED",
+  "ar": "فقط صفر درهم إماراتي لا غير",
+  "en": "Zero UAE Dirhams Only"
+ },
+ {
+  "amount": "1",
+  "code": "AED",
+  "ar": "فقط درهم إماراتي واحد لا غير",
+  "en": "One UAE Dirham Only"
+ },
+ {
+  "amount": "2",
+  "code": "AED",
+  "ar": "فقط درهمان إماراتيان لا غير",
+  "en": "Two UAE Dirhams Only"
+ },
+ {
+  "amount": "3",
+  "code": "AED",
+  "ar": "فقط ثلاثة دراهم إماراتية لا غير",
+  "en": "Three UAE Dirhams Only"
+ },
+ {
+  "amount": "10",
+  "code": "AED",
+  "ar": "فقط عشرة دراهم إماراتية لا غير",
+  "en": "Ten UAE Dirhams Only"
+ },
+ {
+  "amount": "11",
+  "code": "AED",
+  "ar": "فقط أحد عشر درهمًا إماراتيًا لا غير",
+  "en": "Eleven UAE Dirhams Only"
+ },
+ {
+  "amount": "12",
+  "code": "AED",
+  "ar": "فقط اثنا عشر درهمًا إماراتيًا لا غير",
+  "en": "Twelve UAE Dirhams Only"
+ },
+ {
+  "amount": "13",
+  "code": "AED",
+  "ar": "فقط ثلاثة عشر درهمًا إماراتيًا لا غير",
+  "en": "Thirteen UAE Dirhams Only"
+ },
+ {
+  "amount": "18",
+  "code": "AED",
+  "ar": "فقط ثمانية عشر درهمًا إماراتيًا لا غير",
+  "en": "Eighteen UAE Dirhams Only"
+ },
+ {
+  "amount": "21",
+  "code": "AED",
+  "ar": "فقط واحد وعشرون درهمًا إماراتيًا لا غير",
+  "en": "Twenty-One UAE Dirhams Only"
+ },
+ {
+  "amount": "22",
+  "code": "AED",
+  "ar": "فقط اثنان وعشرون درهمًا إماراتيًا لا غير",
+  "en": "Twenty-Two UAE Dirhams Only"
+ },
+ {
+  "amount": "99",
+  "code": "AED",
+  "ar": "فقط تسعة وتسعون درهمًا إماراتيًا لا غير",
+  "en": "Ninety-Nine UAE Dirhams Only"
+ },
+ {
+  "amount": "100",
+  "code": "AED",
+  "ar": "فقط مائة درهم إماراتي لا غير",
+  "en": "One Hundred UAE Dirhams Only"
+ },
+ {
+  "amount": "101",
+  "code": "AED",
+  "ar": "فقط مائة وواحد درهم إماراتي لا غير",
+  "en": "One Hundred One UAE Dirhams Only"
+ },
+ {
+  "amount": "102",
+  "code": "AED",
+  "ar": "فقط مائة واثنان درهم إماراتي لا غير",
+  "en": "One Hundred Two UAE Dirhams Only"
+ },
+ {
+  "amount": "200",
+  "code": "AED",
+  "ar": "فقط مائتا درهم إماراتي لا غير",
+  "en": "Two Hundred UAE Dirhams Only"
+ },
+ {
+  "amount": "300",
+  "code": "AED",
+  "ar": "فقط ثلاثمائة درهم إماراتي لا غير",
+  "en": "Three Hundred UAE Dirhams Only"
+ },
+ {
+  "amount": "1000",
+  "code": "AED",
+  "ar": "فقط ألف درهم إماراتي لا غير",
+  "en": "One Thousand UAE Dirhams Only"
+ },
+ {
+  "amount": "1002",
+  "code": "AED",
+  "ar": "فقط ألف واثنان درهم إماراتي لا غير",
+  "en": "One Thousand Two UAE Dirhams Only"
+ },
+ {
+  "amount": "2000",
+  "code": "AED",
+  "ar": "فقط ألفا درهم إماراتي لا غير",
+  "en": "Two Thousand UAE Dirhams Only"
+ },
+ {
+  "amount": "3000",
+  "code": "AED",
+  "ar": "فقط ثلاثة آلاف درهم إماراتي لا غير",
+  "en": "Three Thousand UAE Dirhams Only"
+ },
+ {
+  "amount": "11000",
+  "code": "AED",
+  "ar": "فقط أحد عشر ألف درهم إماراتي لا غير",
+  "en": "Eleven Thousand UAE Dirhams Only"
+ },
+ {
+  "amount": "13000",
+  "code": "AED",
+  "ar": "فقط ثلاثة عشر ألف درهم إماراتي لا غير",
+  "en": "Thirteen Thousand UAE Dirhams Only"
+ },
+ {
+  "amount": "100000",
+  "code": "AED",
+  "ar": "فقط مائة ألف درهم إماراتي لا غير",
+  "en": "One Hundred Thousand UAE Dirhams Only"
+ },
+ {
+  "amount": "200000",
+  "code": "AED",
+  "ar": "فقط مائتا ألف درهم إماراتي لا غير",
+  "en": "Two Hundred Thousand UAE Dirhams Only"
+ },
+ {
+  "amount": "250000",
+  "code": "AED",
+  "ar": "فقط مائتان وخمسون ألف درهم إماراتي لا غير",
+  "en": "Two Hundred Fifty Thousand UAE Dirhams Only"
+ },
+ {
+  "amount": "1000000",
+  "code": "AED",
+  "ar": "فقط مليون درهم إماراتي لا غير",
+  "en": "One Million UAE Dirhams Only"
+ },
+ {
+  "amount": "1002000",
+  "code": "AED",
+  "ar": "فقط مليون وألفا درهم إماراتي لا غير",
+  "en": "One Million Two Thousand UAE Dirhams Only"
+ },
+ {
+  "amount": "2000000",
+  "code": "AED",
+  "ar": "فقط مليونا درهم إماراتي لا غير",
+  "en": "Two Million UAE Dirhams Only"
+ },
+ {
+  "amount": "3250000.75",
+  "code": "AED",
+  "ar": "فقط ثلاثة ملايين ومائتان وخمسون ألف درهم إماراتي وخمسة وسبعون فلسًا لا غير",
+  "en": "Three Million Two Hundred Fifty Thousand UAE Dirhams and Seventy-Five Fils Only"
+ },
+ {
+  "amount": "1150.50",
+  "code": "AED",
+  "ar": "فقط ألف ومائة وخمسون درهمًا إماراتيًا وخمسون فلسًا لا غير",
+  "en": "One Thousand One Hundred Fifty UAE Dirhams and Fifty Fils Only"
+ },
+ {
+  "amount": "99.995",
+  "code": "AED",
+  "ar": "فقط مائة درهم إماراتي لا غير",
+  "en": "One Hundred UAE Dirhams Only"
+ },
+ {
+  "amount": "0.05",
+  "code": "AED",
+  "ar": "فقط خمسة فلوس لا غير",
+  "en": "Five Fils Only"
+ },
+ {
+  "amount": "0.5",
+  "code": "AED",
+  "ar": "فقط خمسون فلسًا لا غير",
+  "en": "Fifty Fils Only"
+ },
+ {
+  "amount": "0.001",
+  "code": "AED",
+  "ar": "فقط صفر درهم إماراتي لا غير",
+  "en": "Zero UAE Dirhams Only"
+ },
+ {
+  "amount": "0.018",
+  "code": "AED",
+  "ar": "فقط فلسان لا غير",
+  "en": "Two Fils Only"
+ },
+ {
+  "amount": "13.13",
+  "code": "AED",
+  "ar": "فقط ثلاثة عشر درهمًا إماراتيًا وثلاثة عشر فلسًا لا غير",
+  "en": "Thirteen UAE Dirhams and Thirteen Fils Only"
+ },
+ {
+  "amount": "21.21",
+  "code": "AED",
+  "ar": "فقط واحد وعشرون درهمًا إماراتيًا وواحد وعشرون فلسًا لا غير",
+  "en": "Twenty-One UAE Dirhams and Twenty-One Fils Only"
+ },
+ {
+  "amount": "1202.900",
+  "code": "AED",
+  "ar": "فقط ألف ومائتان واثنان درهم إماراتي وتسعون فلسًا لا غير",
+  "en": "One Thousand Two Hundred Two UAE Dirhams and Ninety Fils Only"
+ },
+ {
+  "amount": "987654321098.765",
+  "code": "AED",
+  "ar": "فقط تسعمائة وسبعة وثمانون مليارًا وستمائة وأربعة وخمسون مليونًا وثلاثمائة وواحد وعشرون ألفًا وثمانية وتسعون درهمًا إماراتيًا وسبعة وسبعون فلسًا لا غير",
+  "en": "Nine Hundred Eighty-Seven Billion Six Hundred Fifty-Four Million Three Hundred Twenty-One Thousand Ninety-Eight UAE Dirhams and Seventy-Seven Fils Only"
+ },
+ {
+  "amount": "999999999999.99",
+  "code": "AED",
+  "ar": "فقط تسعمائة وتسعة وتسعون مليارًا وتسعمائة وتسعة وتسعون مليونًا وتسعمائة وتسعة وتسعون ألفًا وتسعمائة وتسعة وتسعون درهمًا إماراتيًا وتسعة وتسعون فلسًا لا غير",
+  "en": "Nine Hundred Ninety-Nine Billion Nine Hundred Ninety-Nine Million Nine Hundred Ninety-Nine Thousand Nine Hundred Ninety-Nine UAE Dirhams and Ninety-Nine Fils Only"
+ },
+ {
+  "amount": "0",
+  "code": "QAR",
+  "ar": "فقط صفر ريال قطري لا غير",
+  "en": "Zero Qatari Riyals Only"
+ },
+ {
+  "amount": "1",
+  "code": "QAR",
+  "ar": "فقط ريال قطري واحد لا غير",
+  "en": "One Qatari Riyal Only"
+ },
+ {
+  "amount": "2",
+  "code": "QAR",
+  "ar": "فقط ريالان قطريان لا غير",
+  "en": "Two Qatari Riyals Only"
+ },
+ {
+  "amount": "3",
+  "code": "QAR",
+  "ar": "فقط ثلاثة ريالات قطرية لا غير",
+  "en": "Three Qatari Riyals Only"
+ },
+ {
+  "amount": "10",
+  "code": "QAR",
+  "ar": "فقط عشرة ريالات قطرية لا غير",
+  "en": "Ten Qatari Riyals Only"
+ },
+ {
+  "amount": "11",
+  "code": "QAR",
+  "ar": "فقط أحد عشر ريالًا قطريًا لا غير",
+  "en": "Eleven Qatari Riyals Only"
+ },
+ {
+  "amount": "12",
+  "code": "QAR",
+  "ar": "فقط اثنا عشر ريالًا قطريًا لا غير",
+  "en": "Twelve Qatari Riyals Only"
+ },
+ {
+  "amount": "13",
+  "code": "QAR",
+  "ar": "فقط ثلاثة عشر ريالًا قطريًا لا غير",
+  "en": "Thirteen Qatari Riyals Only"
+ },
+ {
+  "amount": "18",
+  "code": "QAR",
+  "ar": "فقط ثمانية عشر ريالًا قطريًا لا غير",
+  "en": "Eighteen Qatari Riyals Only"
+ },
+ {
+  "amount": "21",
+  "code": "QAR",
+  "ar": "فقط واحد وعشرون ريالًا قطريًا لا غير",
+  "en": "Twenty-One Qatari Riyals Only"
+ },
+ {
+  "amount": "22",
+  "code": "QAR",
+  "ar": "فقط اثنان وعشرون ريالًا قطريًا لا غير",
+  "en": "Twenty-Two Qatari Riyals Only"
+ },
+ {
+  "amount": "99",
+  "code": "QAR",
+  "ar": "فقط تسعة وتسعون ريالًا قطريًا لا غير",
+  "en": "Ninety-Nine Qatari Riyals Only"
+ },
+ {
+  "amount": "100",
+  "code": "QAR",
+  "ar": "فقط مائة ريال قطري لا غير",
+  "en": "One Hundred Qatari Riyals Only"
+ },
+ {
+  "amount": "101",
+  "code": "QAR",
+  "ar": "فقط مائة وواحد ريال قطري لا غير",
+  "en": "One Hundred One Qatari Riyals Only"
+ },
+ {
+  "amount": "102",
+  "code": "QAR",
+  "ar": "فقط مائة واثنان ريال قطري لا غير",
+  "en": "One Hundred Two Qatari Riyals Only"
+ },
+ {
+  "amount": "200",
+  "code": "QAR",
+  "ar": "فقط مائتا ريال قطري لا غير",
+  "en": "Two Hundred Qatari Riyals Only"
+ },
+ {
+  "amount": "300",
+  "code": "QAR",
+  "ar": "فقط ثلاثمائة ريال قطري لا غير",
+  "en": "Three Hundred Qatari Riyals Only"
+ },
+ {
+  "amount": "1000",
+  "code": "QAR",
+  "ar": "فقط ألف ريال قطري لا غير",
+  "en": "One Thousand Qatari Riyals Only"
+ },
+ {
+  "amount": "1002",
+  "code": "QAR",
+  "ar": "فقط ألف واثنان ريال قطري لا غير",
+  "en": "One Thousand Two Qatari Riyals Only"
+ },
+ {
+  "amount": "2000",
+  "code": "QAR",
+  "ar": "فقط ألفا ريال قطري لا غير",
+  "en": "Two Thousand Qatari Riyals Only"
+ },
+ {
+  "amount": "3000",
+  "code": "QAR",
+  "ar": "فقط ثلاثة آلاف ريال قطري لا غير",
+  "en": "Three Thousand Qatari Riyals Only"
+ },
+ {
+  "amount": "11000",
+  "code": "QAR",
+  "ar": "فقط أحد عشر ألف ريال قطري لا غير",
+  "en": "Eleven Thousand Qatari Riyals Only"
+ },
+ {
+  "amount": "13000",
+  "code": "QAR",
+  "ar": "فقط ثلاثة عشر ألف ريال قطري لا غير",
+  "en": "Thirteen Thousand Qatari Riyals Only"
+ },
+ {
+  "amount": "100000",
+  "code": "QAR",
+  "ar": "فقط مائة ألف ريال قطري لا غير",
+  "en": "One Hundred Thousand Qatari Riyals Only"
+ },
+ {
+  "amount": "200000",
+  "code": "QAR",
+  "ar": "فقط مائتا ألف ريال قطري لا غير",
+  "en": "Two Hundred Thousand Qatari Riyals Only"
+ },
+ {
+  "amount": "250000",
+  "code": "QAR",
+  "ar": "فقط مائتان وخمسون ألف ريال قطري لا غير",
+  "en": "Two Hundred Fifty Thousand Qatari Riyals Only"
+ },
+ {
+  "amount": "1000000",
+  "code": "QAR",
+  "ar": "فقط مليون ريال قطري لا غير",
+  "en": "One Million Qatari Riyals Only"
+ },
+ {
+  "amount": "1002000",
+  "code": "QAR",
+  "ar": "فقط مليون وألفا ريال قطري لا غير",
+  "en": "One Million Two Thousand Qatari Riyals Only"
+ },
+ {
+  "amount": "2000000",
+  "code": "QAR",
+  "ar": "فقط مليونا ريال قطري لا غير",
+  "en": "Two Million Qatari Riyals Only"
+ },
+ {
+  "amount": "3250000.75",
+  "code": "QAR",
+  "ar": "فقط ثلاثة ملايين ومائتان وخمسون ألف ريال قطري وخمسة وسبعون درهمًا لا غير",
+  "en": "Three Million Two Hundred Fifty Thousand Qatari Riyals and Seventy-Five Dirhams Only"
+ },
+ {
+  "amount": "1150.50",
+  "code": "QAR",
+  "ar": "فقط ألف ومائة وخمسون ريالًا قطريًا وخمسون درهمًا لا غير",
+  "en": "One Thousand One Hundred Fifty Qatari Riyals and Fifty Dirhams Only"
+ },
+ {
+  "amount": "99.995",
+  "code": "QAR",
+  "ar": "فقط مائة ريال قطري لا غير",
+  "en": "One Hundred Qatari Riyals Only"
+ },
+ {
+  "amount": "0.05",
+  "code": "QAR",
+  "ar": "فقط خمسة دراهم لا غير",
+  "en": "Five Dirhams Only"
+ },
+ {
+  "amount": "0.5",
+  "code": "QAR",
+  "ar": "فقط خمسون درهمًا لا غير",
+  "en": "Fifty Dirhams Only"
+ },
+ {
+  "amount": "0.001",
+  "code": "QAR",
+  "ar": "فقط صفر ريال قطري لا غير",
+  "en": "Zero Qatari Riyals Only"
+ },
+ {
+  "amount": "0.018",
+  "code": "QAR",
+  "ar": "فقط درهمان لا غير",
+  "en": "Two Dirhams Only"
+ },
+ {
+  "amount": "13.13",
+  "code": "QAR",
+  "ar": "فقط ثلاثة عشر ريالًا قطريًا وثلاثة عشر درهمًا لا غير",
+  "en": "Thirteen Qatari Riyals and Thirteen Dirhams Only"
+ },
+ {
+  "amount": "21.21",
+  "code": "QAR",
+  "ar": "فقط واحد وعشرون ريالًا قطريًا وواحد وعشرون درهمًا لا غير",
+  "en": "Twenty-One Qatari Riyals and Twenty-One Dirhams Only"
+ },
+ {
+  "amount": "1202.900",
+  "code": "QAR",
+  "ar": "فقط ألف ومائتان واثنان ريال قطري وتسعون درهمًا لا غير",
+  "en": "One Thousand Two Hundred Two Qatari Riyals and Ninety Dirhams Only"
+ },
+ {
+  "amount": "987654321098.765",
+  "code": "QAR",
+  "ar": "فقط تسعمائة وسبعة وثمانون مليارًا وستمائة وأربعة وخمسون مليونًا وثلاثمائة وواحد وعشرون ألفًا وثمانية وتسعون ريالًا قطريًا وسبعة وسبعون درهمًا لا غير",
+  "en": "Nine Hundred Eighty-Seven Billion Six Hundred Fifty-Four Million Three Hundred Twenty-One Thousand Ninety-Eight Qatari Riyals and Seventy-Seven Dirhams Only"
+ },
+ {
+  "amount": "999999999999.99",
+  "code": "QAR",
+  "ar": "فقط تسعمائة وتسعة وتسعون مليارًا وتسعمائة وتسعة وتسعون مليونًا وتسعمائة وتسعة وتسعون ألفًا وتسعمائة وتسعة وتسعون ريالًا قطريًا وتسعة وتسعون درهمًا لا غير",
+  "en": "Nine Hundred Ninety-Nine Billion Nine Hundred Ninety-Nine Million Nine Hundred Ninety-Nine Thousand Nine Hundred Ninety-Nine Qatari Riyals and Ninety-Nine Dirhams Only"
+ },
+ {
+  "amount": "0",
+  "code": "KWD",
+  "ar": "فقط صفر دينار كويتي لا غير",
+  "en": "Zero Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "1",
+  "code": "KWD",
+  "ar": "فقط دينار كويتي واحد لا غير",
+  "en": "One Kuwaiti Dinar Only"
+ },
+ {
+  "amount": "2",
+  "code": "KWD",
+  "ar": "فقط ديناران كويتيان لا غير",
+  "en": "Two Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "3",
+  "code": "KWD",
+  "ar": "فقط ثلاثة دنانير كويتية لا غير",
+  "en": "Three Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "10",
+  "code": "KWD",
+  "ar": "فقط عشرة دنانير كويتية لا غير",
+  "en": "Ten Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "11",
+  "code": "KWD",
+  "ar": "فقط أحد عشر دينارًا كويتيًا لا غير",
+  "en": "Eleven Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "12",
+  "code": "KWD",
+  "ar": "فقط اثنا عشر دينارًا كويتيًا لا غير",
+  "en": "Twelve Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "13",
+  "code": "KWD",
+  "ar": "فقط ثلاثة عشر دينارًا كويتيًا لا غير",
+  "en": "Thirteen Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "18",
+  "code": "KWD",
+  "ar": "فقط ثمانية عشر دينارًا كويتيًا لا غير",
+  "en": "Eighteen Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "21",
+  "code": "KWD",
+  "ar": "فقط واحد وعشرون دينارًا كويتيًا لا غير",
+  "en": "Twenty-One Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "22",
+  "code": "KWD",
+  "ar": "فقط اثنان وعشرون دينارًا كويتيًا لا غير",
+  "en": "Twenty-Two Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "99",
+  "code": "KWD",
+  "ar": "فقط تسعة وتسعون دينارًا كويتيًا لا غير",
+  "en": "Ninety-Nine Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "100",
+  "code": "KWD",
+  "ar": "فقط مائة دينار كويتي لا غير",
+  "en": "One Hundred Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "101",
+  "code": "KWD",
+  "ar": "فقط مائة وواحد دينار كويتي لا غير",
+  "en": "One Hundred One Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "102",
+  "code": "KWD",
+  "ar": "فقط مائة واثنان دينار كويتي لا غير",
+  "en": "One Hundred Two Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "200",
+  "code": "KWD",
+  "ar": "فقط مائتا دينار كويتي لا غير",
+  "en": "Two Hundred Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "300",
+  "code": "KWD",
+  "ar": "فقط ثلاثمائة دينار كويتي لا غير",
+  "en": "Three Hundred Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "1000",
+  "code": "KWD",
+  "ar": "فقط ألف دينار كويتي لا غير",
+  "en": "One Thousand Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "1002",
+  "code": "KWD",
+  "ar": "فقط ألف واثنان دينار كويتي لا غير",
+  "en": "One Thousand Two Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "2000",
+  "code": "KWD",
+  "ar": "فقط ألفا دينار كويتي لا غير",
+  "en": "Two Thousand Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "3000",
+  "code": "KWD",
+  "ar": "فقط ثلاثة آلاف دينار كويتي لا غير",
+  "en": "Three Thousand Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "11000",
+  "code": "KWD",
+  "ar": "فقط أحد عشر ألف دينار كويتي لا غير",
+  "en": "Eleven Thousand Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "13000",
+  "code": "KWD",
+  "ar": "فقط ثلاثة عشر ألف دينار كويتي لا غير",
+  "en": "Thirteen Thousand Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "100000",
+  "code": "KWD",
+  "ar": "فقط مائة ألف دينار كويتي لا غير",
+  "en": "One Hundred Thousand Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "200000",
+  "code": "KWD",
+  "ar": "فقط مائتا ألف دينار كويتي لا غير",
+  "en": "Two Hundred Thousand Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "250000",
+  "code": "KWD",
+  "ar": "فقط مائتان وخمسون ألف دينار كويتي لا غير",
+  "en": "Two Hundred Fifty Thousand Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "1000000",
+  "code": "KWD",
+  "ar": "فقط مليون دينار كويتي لا غير",
+  "en": "One Million Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "1002000",
+  "code": "KWD",
+  "ar": "فقط مليون وألفا دينار كويتي لا غير",
+  "en": "One Million Two Thousand Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "2000000",
+  "code": "KWD",
+  "ar": "فقط مليونا دينار كويتي لا غير",
+  "en": "Two Million Kuwaiti Dinars Only"
+ },
+ {
+  "amount": "3250000.75",
+  "code": "KWD",
+  "ar": "فقط ثلاثة ملايين ومائتان وخمسون ألف دينار كويتي وسبعمائة وخمسون فلسًا لا غير",
+  "en": "Three Million Two Hundred Fifty Thousand Kuwaiti Dinars and Seven Hundred Fifty Fils Only"
+ },
+ {
+  "amount": "1150.50",
+  "code": "KWD",
+  "ar": "فقط ألف ومائة وخمسون دينارًا كويتيًا وخمسمائة فلس لا غير",
+  "en": "One Thousand One Hundred Fifty Kuwaiti Dinars and Five Hundred Fils Only"
+ },
+ {
+  "amount": "99.995",
+  "code": "KWD",
+  "ar": "فقط تسعة وتسعون دينارًا كويتيًا وتسعمائة وخمسة وتسعون فلسًا لا غير",
+  "en": "Ninety-Nine Kuwaiti Dinars and Nine Hundred Ninety-Five Fils Only"
+ },
+ {
+  "amount": "0.05",
+  "code": "KWD",
+  "ar": "فقط خمسون فلسًا لا غير",
+  "en": "Fifty Fils Only"
+ },
+ {
+  "amount": "0.5",
+  "code": "KWD",
+  "ar": "فقط خمسمائة فلس لا غير",
+  "en": "Five Hundred Fils Only"
+ },
+ {
+  "amount": "0.001",
+  "code": "KWD",
+  "ar": "فقط فلس واحد لا غير",
+  "en": "One Fils Only"
+ },
+ {
+  "amount": "0.018",
+  "code": "KWD",
+  "ar": "فقط ثمانية عشر فلسًا لا غير",
+  "en": "Eighteen Fils Only"
+ },
+ {
+  "amount": "13.13",
+  "code": "KWD",
+  "ar": "فقط ثلاثة عشر دينارًا كويتيًا ومائة وثلاثون فلسًا لا غير",
+  "en": "Thirteen Kuwaiti Dinars and One Hundred Thirty Fils Only"
+ },
+ {
+  "amount": "21.21",
+  "code": "KWD",
+  "ar": "فقط واحد وعشرون دينارًا كويتيًا ومائتان وعشرة فلوس لا غير",
+  "en": "Twenty-One Kuwaiti Dinars and Two Hundred Ten Fils Only"
+ },
+ {
+  "amount": "1202.900",
+  "code": "KWD",
+  "ar": "فقط ألف ومائتان واثنان دينار كويتي وتسعمائة فلس لا غير",
+  "en": "One Thousand Two Hundred Two Kuwaiti Dinars and Nine Hundred Fils Only"
+ },
+ {
+  "amount": "987654321098.765",
+  "code": "KWD",
+  "ar": "فقط تسعمائة وسبعة وثمانون مليارًا وستمائة وأربعة وخمسون مليونًا وثلاثمائة وواحد وعشرون ألفًا وثمانية وتسعون دينارًا كويتيًا وسبعمائة وخمسة وستون فلسًا لا غير",
+  "en": "Nine Hundred Eighty-Seven Billion Six Hundred Fifty-Four Million Three Hundred Twenty-One Thousand Ninety-Eight Kuwaiti Dinars and Seven Hundred Sixty-Five Fils Only"
+ },
+ {
+  "amount": "999999999999.99",
+  "code": "KWD",
+  "ar": "فقط تسعمائة وتسعة وتسعون مليارًا وتسعمائة وتسعة وتسعون مليونًا وتسعمائة وتسعة وتسعون ألفًا وتسعمائة وتسعة وتسعون دينارًا كويتيًا وتسعمائة وتسعون فلسًا لا غير",
+  "en": "Nine Hundred Ninety-Nine Billion Nine Hundred Ninety-Nine Million Nine Hundred Ninety-Nine Thousand Nine Hundred Ninety-Nine Kuwaiti Dinars and Nine Hundred Ninety Fils Only"
+ },
+ {
+  "amount": "0",
+  "code": "BHD",
+  "ar": "فقط صفر دينار بحريني لا غير",
+  "en": "Zero Bahraini Dinars Only"
+ },
+ {
+  "amount": "1",
+  "code": "BHD",
+  "ar": "فقط دينار بحريني واحد لا غير",
+  "en": "One Bahraini Dinar Only"
+ },
+ {
+  "amount": "2",
+  "code": "BHD",
+  "ar": "فقط ديناران بحرينيان لا غير",
+  "en": "Two Bahraini Dinars Only"
+ },
+ {
+  "amount": "3",
+  "code": "BHD",
+  "ar": "فقط ثلاثة دنانير بحرينية لا غير",
+  "en": "Three Bahraini Dinars Only"
+ },
+ {
+  "amount": "10",
+  "code": "BHD",
+  "ar": "فقط عشرة دنانير بحرينية لا غير",
+  "en": "Ten Bahraini Dinars Only"
+ },
+ {
+  "amount": "11",
+  "code": "BHD",
+  "ar": "فقط أحد عشر دينارًا بحرينيًا لا غير",
+  "en": "Eleven Bahraini Dinars Only"
+ },
+ {
+  "amount": "12",
+  "code": "BHD",
+  "ar": "فقط اثنا عشر دينارًا بحرينيًا لا غير",
+  "en": "Twelve Bahraini Dinars Only"
+ },
+ {
+  "amount": "13",
+  "code": "BHD",
+  "ar": "فقط ثلاثة عشر دينارًا بحرينيًا لا غير",
+  "en": "Thirteen Bahraini Dinars Only"
+ },
+ {
+  "amount": "18",
+  "code": "BHD",
+  "ar": "فقط ثمانية عشر دينارًا بحرينيًا لا غير",
+  "en": "Eighteen Bahraini Dinars Only"
+ },
+ {
+  "amount": "21",
+  "code": "BHD",
+  "ar": "فقط واحد وعشرون دينارًا بحرينيًا لا غير",
+  "en": "Twenty-One Bahraini Dinars Only"
+ },
+ {
+  "amount": "22",
+  "code": "BHD",
+  "ar": "فقط اثنان وعشرون دينارًا بحرينيًا لا غير",
+  "en": "Twenty-Two Bahraini Dinars Only"
+ },
+ {
+  "amount": "99",
+  "code": "BHD",
+  "ar": "فقط تسعة وتسعون دينارًا بحرينيًا لا غير",
+  "en": "Ninety-Nine Bahraini Dinars Only"
+ },
+ {
+  "amount": "100",
+  "code": "BHD",
+  "ar": "فقط مائة دينار بحريني لا غير",
+  "en": "One Hundred Bahraini Dinars Only"
+ },
+ {
+  "amount": "101",
+  "code": "BHD",
+  "ar": "فقط مائة وواحد دينار بحريني لا غير",
+  "en": "One Hundred One Bahraini Dinars Only"
+ },
+ {
+  "amount": "102",
+  "code": "BHD",
+  "ar": "فقط مائة واثنان دينار بحريني لا غير",
+  "en": "One Hundred Two Bahraini Dinars Only"
+ },
+ {
+  "amount": "200",
+  "code": "BHD",
+  "ar": "فقط مائتا دينار بحريني لا غير",
+  "en": "Two Hundred Bahraini Dinars Only"
+ },
+ {
+  "amount": "300",
+  "code": "BHD",
+  "ar": "فقط ثلاثمائة دينار بحريني لا غير",
+  "en": "Three Hundred Bahraini Dinars Only"
+ },
+ {
+  "amount": "1000",
+  "code": "BHD",
+  "ar": "فقط ألف دينار بحريني لا غير",
+  "en": "One Thousand Bahraini Dinars Only"
+ },
+ {
+  "amount": "1002",
+  "code": "BHD",
+  "ar": "فقط ألف واثنان دينار بحريني لا غير",
+  "en": "One Thousand Two Bahraini Dinars Only"
+ },
+ {
+  "amount": "2000",
+  "code": "BHD",
+  "ar": "فقط ألفا دينار بحريني لا غير",
+  "en": "Two Thousand Bahraini Dinars Only"
+ },
+ {
+  "amount": "3000",
+  "code": "BHD",
+  "ar": "فقط ثلاثة آلاف دينار بحريني لا غير",
+  "en": "Three Thousand Bahraini Dinars Only"
+ },
+ {
+  "amount": "11000",
+  "code": "BHD",
+  "ar": "فقط أحد عشر ألف دينار بحريني لا غير",
+  "en": "Eleven Thousand Bahraini Dinars Only"
+ },
+ {
+  "amount": "13000",
+  "code": "BHD",
+  "ar": "فقط ثلاثة عشر ألف دينار بحريني لا غير",
+  "en": "Thirteen Thousand Bahraini Dinars Only"
+ },
+ {
+  "amount": "100000",
+  "code": "BHD",
+  "ar": "فقط مائة ألف دينار بحريني لا غير",
+  "en": "One Hundred Thousand Bahraini Dinars Only"
+ },
+ {
+  "amount": "200000",
+  "code": "BHD",
+  "ar": "فقط مائتا ألف دينار بحريني لا غير",
+  "en": "Two Hundred Thousand Bahraini Dinars Only"
+ },
+ {
+  "amount": "250000",
+  "code": "BHD",
+  "ar": "فقط مائتان وخمسون ألف دينار بحريني لا غير",
+  "en": "Two Hundred Fifty Thousand Bahraini Dinars Only"
+ },
+ {
+  "amount": "1000000",
+  "code": "BHD",
+  "ar": "فقط مليون دينار بحريني لا غير",
+  "en": "One Million Bahraini Dinars Only"
+ },
+ {
+  "amount": "1002000",
+  "code": "BHD",
+  "ar": "فقط مليون وألفا دينار بحريني لا غير",
+  "en": "One Million Two Thousand Bahraini Dinars Only"
+ },
+ {
+  "amount": "2000000",
+  "code": "BHD",
+  "ar": "فقط مليونا دينار بحريني لا غير",
+  "en": "Two Million Bahraini Dinars Only"
+ },
+ {
+  "amount": "3250000.75",
+  "code": "BHD",
+  "ar": "فقط ثلاثة ملايين ومائتان وخمسون ألف دينار بحريني وسبعمائة وخمسون فلسًا لا غير",
+  "en": "Three Million Two Hundred Fifty Thousand Bahraini Dinars and Seven Hundred Fifty Fils Only"
+ },
+ {
+  "amount": "1150.50",
+  "code": "BHD",
+  "ar": "فقط ألف ومائة وخمسون دينارًا بحرينيًا وخمسمائة فلس لا غير",
+  "en": "One Thousand One Hundred Fifty Bahraini Dinars and Five Hundred Fils Only"
+ },
+ {
+  "amount": "99.995",
+  "code": "BHD",
+  "ar": "فقط تسعة وتسعون دينارًا بحرينيًا وتسعمائة وخمسة وتسعون فلسًا لا غير",
+  "en": "Ninety-Nine Bahraini Dinars and Nine Hundred Ninety-Five Fils Only"
+ },
+ {
+  "amount": "0.05",
+  "code": "BHD",
+  "ar": "فقط خمسون فلسًا لا غير",
+  "en": "Fifty Fils Only"
+ },
+ {
+  "amount": "0.5",
+  "code": "BHD",
+  "ar": "فقط خمسمائة فلس لا غير",
+  "en": "Five Hundred Fils Only"
+ },
+ {
+  "amount": "0.001",
+  "code": "BHD",
+  "ar": "فقط فلس واحد لا غير",
+  "en": "One Fils Only"
+ },
+ {
+  "amount": "0.018",
+  "code": "BHD",
+  "ar": "فقط ثمانية عشر فلسًا لا غير",
+  "en": "Eighteen Fils Only"
+ },
+ {
+  "amount": "13.13",
+  "code": "BHD",
+  "ar": "فقط ثلاثة عشر دينارًا بحرينيًا ومائة وثلاثون فلسًا لا غير",
+  "en": "Thirteen Bahraini Dinars and One Hundred Thirty Fils Only"
+ },
+ {
+  "amount": "21.21",
+  "code": "BHD",
+  "ar": "فقط واحد وعشرون دينارًا بحرينيًا ومائتان وعشرة فلوس لا غير",
+  "en": "Twenty-One Bahraini Dinars and Two Hundred Ten Fils Only"
+ },
+ {
+  "amount": "1202.900",
+  "code": "BHD",
+  "ar": "فقط ألف ومائتان واثنان دينار بحريني وتسعمائة فلس لا غير",
+  "en": "One Thousand Two Hundred Two Bahraini Dinars and Nine Hundred Fils Only"
+ },
+ {
+  "amount": "987654321098.765",
+  "code": "BHD",
+  "ar": "فقط تسعمائة وسبعة وثمانون مليارًا وستمائة وأربعة وخمسون مليونًا وثلاثمائة وواحد وعشرون ألفًا وثمانية وتسعون دينارًا بحرينيًا وسبعمائة وخمسة وستون فلسًا لا غير",
+  "en": "Nine Hundred Eighty-Seven Billion Six Hundred Fifty-Four Million Three Hundred Twenty-One Thousand Ninety-Eight Bahraini Dinars and Seven Hundred Sixty-Five Fils Only"
+ },
+ {
+  "amount": "999999999999.99",
+  "code": "BHD",
+  "ar": "فقط تسعمائة وتسعة وتسعون مليارًا وتسعمائة وتسعة وتسعون مليونًا وتسعمائة وتسعة وتسعون ألفًا وتسعمائة وتسعة وتسعون دينارًا بحرينيًا وتسعمائة وتسعون فلسًا لا غير",
+  "en": "Nine Hundred Ninety-Nine Billion Nine Hundred Ninety-Nine Million Nine Hundred Ninety-Nine Thousand Nine Hundred Ninety-Nine Bahraini Dinars and Nine Hundred Ninety Fils Only"
+ },
+ {
+  "amount": "0",
+  "code": "OMR",
+  "ar": "فقط صفر ريال عماني لا غير",
+  "en": "Zero Omani Rials Only"
+ },
+ {
+  "amount": "1",
+  "code": "OMR",
+  "ar": "فقط ريال عماني واحد لا غير",
+  "en": "One Omani Rial Only"
+ },
+ {
+  "amount": "2",
+  "code": "OMR",
+  "ar": "فقط ريالان عمانيان لا غير",
+  "en": "Two Omani Rials Only"
+ },
+ {
+  "amount": "3",
+  "code": "OMR",
+  "ar": "فقط ثلاثة ريالات عمانية لا غير",
+  "en": "Three Omani Rials Only"
+ },
+ {
+  "amount": "10",
+  "code": "OMR",
+  "ar": "فقط عشرة ريالات عمانية لا غير",
+  "en": "Ten Omani Rials Only"
+ },
+ {
+  "amount": "11",
+  "code": "OMR",
+  "ar": "فقط أحد عشر ريالًا عمانيًا لا غير",
+  "en": "Eleven Omani Rials Only"
+ },
+ {
+  "amount": "12",
+  "code": "OMR",
+  "ar": "فقط اثنا عشر ريالًا عمانيًا لا غير",
+  "en": "Twelve Omani Rials Only"
+ },
+ {
+  "amount": "13",
+  "code": "OMR",
+  "ar": "فقط ثلاثة عشر ريالًا عمانيًا لا غير",
+  "en": "Thirteen Omani Rials Only"
+ },
+ {
+  "amount": "18",
+  "code": "OMR",
+  "ar": "فقط ثمانية عشر ريالًا عمانيًا لا غير",
+  "en": "Eighteen Omani Rials Only"
+ },
+ {
+  "amount": "21",
+  "code": "OMR",
+  "ar": "فقط واحد وعشرون ريالًا عمانيًا لا غير",
+  "en": "Twenty-One Omani Rials Only"
+ },
+ {
+  "amount": "22",
+  "code": "OMR",
+  "ar": "فقط اثنان وعشرون ريالًا عمانيًا لا غير",
+  "en": "Twenty-Two Omani Rials Only"
+ },
+ {
+  "amount": "99",
+  "code": "OMR",
+  "ar": "فقط تسعة وتسعون ريالًا عمانيًا لا غير",
+  "en": "Ninety-Nine Omani Rials Only"
+ },
+ {
+  "amount": "100",
+  "code": "OMR",
+  "ar": "فقط مائة ريال عماني لا غير",
+  "en": "One Hundred Omani Rials Only"
+ },
+ {
+  "amount": "101",
+  "code": "OMR",
+  "ar": "فقط مائة وواحد ريال عماني لا غير",
+  "en": "One Hundred One Omani Rials Only"
+ },
+ {
+  "amount": "102",
+  "code": "OMR",
+  "ar": "فقط مائة واثنان ريال عماني لا غير",
+  "en": "One Hundred Two Omani Rials Only"
+ },
+ {
+  "amount": "200",
+  "code": "OMR",
+  "ar": "فقط مائتا ريال عماني لا غير",
+  "en": "Two Hundred Omani Rials Only"
+ },
+ {
+  "amount": "300",
+  "code": "OMR",
+  "ar": "فقط ثلاثمائة ريال عماني لا غير",
+  "en": "Three Hundred Omani Rials Only"
+ },
+ {
+  "amount": "1000",
+  "code": "OMR",
+  "ar": "فقط ألف ريال عماني لا غير",
+  "en": "One Thousand Omani Rials Only"
+ },
+ {
+  "amount": "1002",
+  "code": "OMR",
+  "ar": "فقط ألف واثنان ريال عماني لا غير",
+  "en": "One Thousand Two Omani Rials Only"
+ },
+ {
+  "amount": "2000",
+  "code": "OMR",
+  "ar": "فقط ألفا ريال عماني لا غير",
+  "en": "Two Thousand Omani Rials Only"
+ },
+ {
+  "amount": "3000",
+  "code": "OMR",
+  "ar": "فقط ثلاثة آلاف ريال عماني لا غير",
+  "en": "Three Thousand Omani Rials Only"
+ },
+ {
+  "amount": "11000",
+  "code": "OMR",
+  "ar": "فقط أحد عشر ألف ريال عماني لا غير",
+  "en": "Eleven Thousand Omani Rials Only"
+ },
+ {
+  "amount": "13000",
+  "code": "OMR",
+  "ar": "فقط ثلاثة عشر ألف ريال عماني لا غير",
+  "en": "Thirteen Thousand Omani Rials Only"
+ },
+ {
+  "amount": "100000",
+  "code": "OMR",
+  "ar": "فقط مائة ألف ريال عماني لا غير",
+  "en": "One Hundred Thousand Omani Rials Only"
+ },
+ {
+  "amount": "200000",
+  "code": "OMR",
+  "ar": "فقط مائتا ألف ريال عماني لا غير",
+  "en": "Two Hundred Thousand Omani Rials Only"
+ },
+ {
+  "amount": "250000",
+  "code": "OMR",
+  "ar": "فقط مائتان وخمسون ألف ريال عماني لا غير",
+  "en": "Two Hundred Fifty Thousand Omani Rials Only"
+ },
+ {
+  "amount": "1000000",
+  "code": "OMR",
+  "ar": "فقط مليون ريال عماني لا غير",
+  "en": "One Million Omani Rials Only"
+ },
+ {
+  "amount": "1002000",
+  "code": "OMR",
+  "ar": "فقط مليون وألفا ريال عماني لا غير",
+  "en": "One Million Two Thousand Omani Rials Only"
+ },
+ {
+  "amount": "2000000",
+  "code": "OMR",
+  "ar": "فقط مليونا ريال عماني لا غير",
+  "en": "Two Million Omani Rials Only"
+ },
+ {
+  "amount": "3250000.75",
+  "code": "OMR",
+  "ar": "فقط ثلاثة ملايين ومائتان وخمسون ألف ريال عماني وسبعمائة وخمسون بيسةً لا غير",
+  "en": "Three Million Two Hundred Fifty Thousand Omani Rials and Seven Hundred Fifty Baisas Only"
+ },
+ {
+  "amount": "1150.50",
+  "code": "OMR",
+  "ar": "فقط ألف ومائة وخمسون ريالًا عمانيًا وخمسمائة بيسة لا غير",
+  "en": "One Thousand One Hundred Fifty Omani Rials and Five Hundred Baisas Only"
+ },
+ {
+  "amount": "99.995",
+  "code": "OMR",
+  "ar": "فقط تسعة وتسعون ريالًا عمانيًا وتسعمائة وخمس وتسعون بيسةً لا غير",
+  "en": "Ninety-Nine Omani Rials and Nine Hundred Ninety-Five Baisas Only"
+ },
+ {
+  "amount": "0.05",
+  "code": "OMR",
+  "ar": "فقط خمسون بيسةً لا غير",
+  "en": "Fifty Baisas Only"
+ },
+ {
+  "amount": "0.5",
+  "code": "OMR",
+  "ar": "فقط خمسمائة بيسة لا غير",
+  "en": "Five Hundred Baisas Only"
+ },
+ {
+  "amount": "0.001",
+  "code": "OMR",
+  "ar": "فقط بيسة واحدة لا غير",
+  "en": "One Baisa Only"
+ },
+ {
+  "amount": "0.018",
+  "code": "OMR",
+  "ar": "فقط ثماني عشرة بيسةً لا غير",
+  "en": "Eighteen Baisas Only"
+ },
+ {
+  "amount": "13.13",
+  "code": "OMR",
+  "ar": "فقط ثلاثة عشر ريالًا عمانيًا ومائة وثلاثون بيسةً لا غير",
+  "en": "Thirteen Omani Rials and One Hundred Thirty Baisas Only"
+ },
+ {
+  "amount": "21.21",
+  "code": "OMR",
+  "ar": "فقط واحد وعشرون ريالًا عمانيًا ومائتان وعشر بيسات لا غير",
+  "en": "Twenty-One Omani Rials and Two Hundred Ten Baisas Only"
+ },
+ {
+  "amount": "1202.900",
+  "code": "OMR",
+  "ar": "فقط ألف ومائتان واثنان ريال عماني وتسعمائة بيسة لا غير",
+  "en": "One Thousand Two Hundred Two Omani Rials and Nine Hundred Baisas Only"
+ },
+ {
+  "amount": "987654321098.765",
+  "code": "OMR",
+  "ar": "فقط تسعمائة وسبعة وثمانون مليارًا وستمائة وأربعة وخمسون مليونًا وثلاثمائة وواحد وعشرون ألفًا وثمانية وتسعون ريالًا عمانيًا وسبعمائة وخمس وستون بيسةً لا غير",
+  "en": "Nine Hundred Eighty-Seven Billion Six Hundred Fifty-Four Million Three Hundred Twenty-One Thousand Ninety-Eight Omani Rials and Seven Hundred Sixty-Five Baisas Only"
+ },
+ {
+  "amount": "999999999999.99",
+  "code": "OMR",
+  "ar": "فقط تسعمائة وتسعة وتسعون مليارًا وتسعمائة وتسعة وتسعون مليونًا وتسعمائة وتسعة وتسعون ألفًا وتسعمائة وتسعة وتسعون ريالًا عمانيًا وتسعمائة وتسعون بيسةً لا غير",
+  "en": "Nine Hundred Ninety-Nine Billion Nine Hundred Ninety-Nine Million Nine Hundred Ninety-Nine Thousand Nine Hundred Ninety-Nine Omani Rials and Nine Hundred Ninety Baisas Only"
+ },
+ {
+  "amount": "0",
+  "code": "JOD",
+  "ar": "فقط صفر دينار أردني لا غير",
+  "en": "Zero Jordanian Dinars Only"
+ },
+ {
+  "amount": "1",
+  "code": "JOD",
+  "ar": "فقط دينار أردني واحد لا غير",
+  "en": "One Jordanian Dinar Only"
+ },
+ {
+  "amount": "2",
+  "code": "JOD",
+  "ar": "فقط ديناران أردنيان لا غير",
+  "en": "Two Jordanian Dinars Only"
+ },
+ {
+  "amount": "3",
+  "code": "JOD",
+  "ar": "فقط ثلاثة دنانير أردنية لا غير",
+  "en": "Three Jordanian Dinars Only"
+ },
+ {
+  "amount": "10",
+  "code": "JOD",
+  "ar": "فقط عشرة دنانير أردنية لا غير",
+  "en": "Ten Jordanian Dinars Only"
+ },
+ {
+  "amount": "11",
+  "code": "JOD",
+  "ar": "فقط أحد عشر دينارًا أردنيًا لا غير",
+  "en": "Eleven Jordanian Dinars Only"
+ },
+ {
+  "amount": "12",
+  "code": "JOD",
+  "ar": "فقط اثنا عشر دينارًا أردنيًا لا غير",
+  "en": "Twelve Jordanian Dinars Only"
+ },
+ {
+  "amount": "13",
+  "code": "JOD",
+  "ar": "فقط ثلاثة عشر دينارًا أردنيًا لا غير",
+  "en": "Thirteen Jordanian Dinars Only"
+ },
+ {
+  "amount": "18",
+  "code": "JOD",
+  "ar": "فقط ثمانية عشر دينارًا أردنيًا لا غير",
+  "en": "Eighteen Jordanian Dinars Only"
+ },
+ {
+  "amount": "21",
+  "code": "JOD",
+  "ar": "فقط واحد وعشرون دينارًا أردنيًا لا غير",
+  "en": "Twenty-One Jordanian Dinars Only"
+ },
+ {
+  "amount": "22",
+  "code": "JOD",
+  "ar": "فقط اثنان وعشرون دينارًا أردنيًا لا غير",
+  "en": "Twenty-Two Jordanian Dinars Only"
+ },
+ {
+  "amount": "99",
+  "code": "JOD",
+  "ar": "فقط تسعة وتسعون دينارًا أردنيًا لا غير",
+  "en": "Ninety-Nine Jordanian Dinars Only"
+ },
+ {
+  "amount": "100",
+  "code": "JOD",
+  "ar": "فقط مائة دينار أردني لا غير",
+  "en": "One Hundred Jordanian Dinars Only"
+ },
+ {
+  "amount": "101",
+  "code": "JOD",
+  "ar": "فقط مائة وواحد دينار أردني لا غير",
+  "en": "One Hundred One Jordanian Dinars Only"
+ },
+ {
+  "amount": "102",
+  "code": "JOD",
+  "ar": "فقط مائة واثنان دينار أردني لا غير",
+  "en": "One Hundred Two Jordanian Dinars Only"
+ },
+ {
+  "amount": "200",
+  "code": "JOD",
+  "ar": "فقط مائتا دينار أردني لا غير",
+  "en": "Two Hundred Jordanian Dinars Only"
+ },
+ {
+  "amount": "300",
+  "code": "JOD",
+  "ar": "فقط ثلاثمائة دينار أردني لا غير",
+  "en": "Three Hundred Jordanian Dinars Only"
+ },
+ {
+  "amount": "1000",
+  "code": "JOD",
+  "ar": "فقط ألف دينار أردني لا غير",
+  "en": "One Thousand Jordanian Dinars Only"
+ },
+ {
+  "amount": "1002",
+  "code": "JOD",
+  "ar": "فقط ألف واثنان دينار أردني لا غير",
+  "en": "One Thousand Two Jordanian Dinars Only"
+ },
+ {
+  "amount": "2000",
+  "code": "JOD",
+  "ar": "فقط ألفا دينار أردني لا غير",
+  "en": "Two Thousand Jordanian Dinars Only"
+ },
+ {
+  "amount": "3000",
+  "code": "JOD",
+  "ar": "فقط ثلاثة آلاف دينار أردني لا غير",
+  "en": "Three Thousand Jordanian Dinars Only"
+ },
+ {
+  "amount": "11000",
+  "code": "JOD",
+  "ar": "فقط أحد عشر ألف دينار أردني لا غير",
+  "en": "Eleven Thousand Jordanian Dinars Only"
+ },
+ {
+  "amount": "13000",
+  "code": "JOD",
+  "ar": "فقط ثلاثة عشر ألف دينار أردني لا غير",
+  "en": "Thirteen Thousand Jordanian Dinars Only"
+ },
+ {
+  "amount": "100000",
+  "code": "JOD",
+  "ar": "فقط مائة ألف دينار أردني لا غير",
+  "en": "One Hundred Thousand Jordanian Dinars Only"
+ },
+ {
+  "amount": "200000",
+  "code": "JOD",
+  "ar": "فقط مائتا ألف دينار أردني لا غير",
+  "en": "Two Hundred Thousand Jordanian Dinars Only"
+ },
+ {
+  "amount": "250000",
+  "code": "JOD",
+  "ar": "فقط مائتان وخمسون ألف دينار أردني لا غير",
+  "en": "Two Hundred Fifty Thousand Jordanian Dinars Only"
+ },
+ {
+  "amount": "1000000",
+  "code": "JOD",
+  "ar": "فقط مليون دينار أردني لا غير",
+  "en": "One Million Jordanian Dinars Only"
+ },
+ {
+  "amount": "1002000",
+  "code": "JOD",
+  "ar": "فقط مليون وألفا دينار أردني لا غير",
+  "en": "One Million Two Thousand Jordanian Dinars Only"
+ },
+ {
+  "amount": "2000000",
+  "code": "JOD",
+  "ar": "فقط مليونا دينار أردني لا غير",
+  "en": "Two Million Jordanian Dinars Only"
+ },
+ {
+  "amount": "3250000.75",
+  "code": "JOD",
+  "ar": "فقط ثلاثة ملايين ومائتان وخمسون ألف دينار أردني وسبعمائة وخمسون فلسًا لا غير",
+  "en": "Three Million Two Hundred Fifty Thousand Jordanian Dinars and Seven Hundred Fifty Fils Only"
+ },
+ {
+  "amount": "1150.50",
+  "code": "JOD",
+  "ar": "فقط ألف ومائة وخمسون دينارًا أردنيًا وخمسمائة فلس لا غير",
+  "en": "One Thousand One Hundred Fifty Jordanian Dinars and Five Hundred Fils Only"
+ },
+ {
+  "amount": "99.995",
+  "code": "JOD",
+  "ar": "فقط تسعة وتسعون دينارًا أردنيًا وتسعمائة وخمسة وتسعون فلسًا لا غير",
+  "en": "Ninety-Nine Jordanian Dinars and Nine Hundred Ninety-Five Fils Only"
+ },
+ {
+  "amount": "0.05",
+  "code": "JOD",
+  "ar": "فقط خمسون فلسًا لا غير",
+  "en": "Fifty Fils Only"
+ },
+ {
+  "amount": "0.5",
+  "code": "JOD",
+  "ar": "فقط خمسمائة فلس لا غير",
+  "en": "Five Hundred Fils Only"
+ },
+ {
+  "amount": "0.001",
+  "code": "JOD",
+  "ar": "فقط فلس واحد لا غير",
+  "en": "One Fils Only"
+ },
+ {
+  "amount": "0.018",
+  "code": "JOD",
+  "ar": "فقط ثمانية عشر فلسًا لا غير",
+  "en": "Eighteen Fils Only"
+ },
+ {
+  "amount": "13.13",
+  "code": "JOD",
+  "ar": "فقط ثلاثة عشر دينارًا أردنيًا ومائة وثلاثون فلسًا لا غير",
+  "en": "Thirteen Jordanian Dinars and One Hundred Thirty Fils Only"
+ },
+ {
+  "amount": "21.21",
+  "code": "JOD",
+  "ar": "فقط واحد وعشرون دينارًا أردنيًا ومائتان وعشرة فلوس لا غير",
+  "en": "Twenty-One Jordanian Dinars and Two Hundred Ten Fils Only"
+ },
+ {
+  "amount": "1202.900",
+  "code": "JOD",
+  "ar": "فقط ألف ومائتان واثنان دينار أردني وتسعمائة فلس لا غير",
+  "en": "One Thousand Two Hundred Two Jordanian Dinars and Nine Hundred Fils Only"
+ },
+ {
+  "amount": "987654321098.765",
+  "code": "JOD",
+  "ar": "فقط تسعمائة وسبعة وثمانون مليارًا وستمائة وأربعة وخمسون مليونًا وثلاثمائة وواحد وعشرون ألفًا وثمانية وتسعون دينارًا أردنيًا وسبعمائة وخمسة وستون فلسًا لا غير",
+  "en": "Nine Hundred Eighty-Seven Billion Six Hundred Fifty-Four Million Three Hundred Twenty-One Thousand Ninety-Eight Jordanian Dinars and Seven Hundred Sixty-Five Fils Only"
+ },
+ {
+  "amount": "999999999999.99",
+  "code": "JOD",
+  "ar": "فقط تسعمائة وتسعة وتسعون مليارًا وتسعمائة وتسعة وتسعون مليونًا وتسعمائة وتسعة وتسعون ألفًا وتسعمائة وتسعة وتسعون دينارًا أردنيًا وتسعمائة وتسعون فلسًا لا غير",
+  "en": "Nine Hundred Ninety-Nine Billion Nine Hundred Ninety-Nine Million Nine Hundred Ninety-Nine Thousand Nine Hundred Ninety-Nine Jordanian Dinars and Nine Hundred Ninety Fils Only"
+ },
+ {
+  "amount": "0",
+  "code": "MAD",
+  "ar": "فقط صفر درهم مغربي لا غير",
+  "en": "Zero Moroccan Dirhams Only"
+ },
+ {
+  "amount": "1",
+  "code": "MAD",
+  "ar": "فقط درهم مغربي واحد لا غير",
+  "en": "One Moroccan Dirham Only"
+ },
+ {
+  "amount": "2",
+  "code": "MAD",
+  "ar": "فقط درهمان مغربيان لا غير",
+  "en": "Two Moroccan Dirhams Only"
+ },
+ {
+  "amount": "3",
+  "code": "MAD",
+  "ar": "فقط ثلاثة دراهم مغربية لا غير",
+  "en": "Three Moroccan Dirhams Only"
+ },
+ {
+  "amount": "10",
+  "code": "MAD",
+  "ar": "فقط عشرة دراهم مغربية لا غير",
+  "en": "Ten Moroccan Dirhams Only"
+ },
+ {
+  "amount": "11",
+  "code": "MAD",
+  "ar": "فقط أحد عشر درهمًا مغربيًا لا غير",
+  "en": "Eleven Moroccan Dirhams Only"
+ },
+ {
+  "amount": "12",
+  "code": "MAD",
+  "ar": "فقط اثنا عشر درهمًا مغربيًا لا غير",
+  "en": "Twelve Moroccan Dirhams Only"
+ },
+ {
+  "amount": "13",
+  "code": "MAD",
+  "ar": "فقط ثلاثة عشر درهمًا مغربيًا لا غير",
+  "en": "Thirteen Moroccan Dirhams Only"
+ },
+ {
+  "amount": "18",
+  "code": "MAD",
+  "ar": "فقط ثمانية عشر درهمًا مغربيًا لا غير",
+  "en": "Eighteen Moroccan Dirhams Only"
+ },
+ {
+  "amount": "21",
+  "code": "MAD",
+  "ar": "فقط واحد وعشرون درهمًا مغربيًا لا غير",
+  "en": "Twenty-One Moroccan Dirhams Only"
+ },
+ {
+  "amount": "22",
+  "code": "MAD",
+  "ar": "فقط اثنان وعشرون درهمًا مغربيًا لا غير",
+  "en": "Twenty-Two Moroccan Dirhams Only"
+ },
+ {
+  "amount": "99",
+  "code": "MAD",
+  "ar": "فقط تسعة وتسعون درهمًا مغربيًا لا غير",
+  "en": "Ninety-Nine Moroccan Dirhams Only"
+ },
+ {
+  "amount": "100",
+  "code": "MAD",
+  "ar": "فقط مائة درهم مغربي لا غير",
+  "en": "One Hundred Moroccan Dirhams Only"
+ },
+ {
+  "amount": "101",
+  "code": "MAD",
+  "ar": "فقط مائة وواحد درهم مغربي لا غير",
+  "en": "One Hundred One Moroccan Dirhams Only"
+ },
+ {
+  "amount": "102",
+  "code": "MAD",
+  "ar": "فقط مائة واثنان درهم مغربي لا غير",
+  "en": "One Hundred Two Moroccan Dirhams Only"
+ },
+ {
+  "amount": "200",
+  "code": "MAD",
+  "ar": "فقط مائتا درهم مغربي لا غير",
+  "en": "Two Hundred Moroccan Dirhams Only"
+ },
+ {
+  "amount": "300",
+  "code": "MAD",
+  "ar": "فقط ثلاثمائة درهم مغربي لا غير",
+  "en": "Three Hundred Moroccan Dirhams Only"
+ },
+ {
+  "amount": "1000",
+  "code": "MAD",
+  "ar": "فقط ألف درهم مغربي لا غير",
+  "en": "One Thousand Moroccan Dirhams Only"
+ },
+ {
+  "amount": "1002",
+  "code": "MAD",
+  "ar": "فقط ألف واثنان درهم مغربي لا غير",
+  "en": "One Thousand Two Moroccan Dirhams Only"
+ },
+ {
+  "amount": "2000",
+  "code": "MAD",
+  "ar": "فقط ألفا درهم مغربي لا غير",
+  "en": "Two Thousand Moroccan Dirhams Only"
+ },
+ {
+  "amount": "3000",
+  "code": "MAD",
+  "ar": "فقط ثلاثة آلاف درهم مغربي لا غير",
+  "en": "Three Thousand Moroccan Dirhams Only"
+ },
+ {
+  "amount": "11000",
+  "code": "MAD",
+  "ar": "فقط أحد عشر ألف درهم مغربي لا غير",
+  "en": "Eleven Thousand Moroccan Dirhams Only"
+ },
+ {
+  "amount": "13000",
+  "code": "MAD",
+  "ar": "فقط ثلاثة عشر ألف درهم مغربي لا غير",
+  "en": "Thirteen Thousand Moroccan Dirhams Only"
+ },
+ {
+  "amount": "100000",
+  "code": "MAD",
+  "ar": "فقط مائة ألف درهم مغربي لا غير",
+  "en": "One Hundred Thousand Moroccan Dirhams Only"
+ },
+ {
+  "amount": "200000",
+  "code": "MAD",
+  "ar": "فقط مائتا ألف درهم مغربي لا غير",
+  "en": "Two Hundred Thousand Moroccan Dirhams Only"
+ },
+ {
+  "amount": "250000",
+  "code": "MAD",
+  "ar": "فقط مائتان وخمسون ألف درهم مغربي لا غير",
+  "en": "Two Hundred Fifty Thousand Moroccan Dirhams Only"
+ },
+ {
+  "amount": "1000000",
+  "code": "MAD",
+  "ar": "فقط مليون درهم مغربي لا غير",
+  "en": "One Million Moroccan Dirhams Only"
+ },
+ {
+  "amount": "1002000",
+  "code": "MAD",
+  "ar": "فقط مليون وألفا درهم مغربي لا غير",
+  "en": "One Million Two Thousand Moroccan Dirhams Only"
+ },
+ {
+  "amount": "2000000",
+  "code": "MAD",
+  "ar": "فقط مليونا درهم مغربي لا غير",
+  "en": "Two Million Moroccan Dirhams Only"
+ },
+ {
+  "amount": "3250000.75",
+  "code": "MAD",
+  "ar": "فقط ثلاثة ملايين ومائتان وخمسون ألف درهم مغربي وخمسة وسبعون سنتيمًا لا غير",
+  "en": "Three Million Two Hundred Fifty Thousand Moroccan Dirhams and Seventy-Five Centimes Only"
+ },
+ {
+  "amount": "1150.50",
+  "code": "MAD",
+  "ar": "فقط ألف ومائة وخمسون درهمًا مغربيًا وخمسون سنتيمًا لا غير",
+  "en": "One Thousand One Hundred Fifty Moroccan Dirhams and Fifty Centimes Only"
+ },
+ {
+  "amount": "99.995",
+  "code": "MAD",
+  "ar": "فقط مائة درهم مغربي لا غير",
+  "en": "One Hundred Moroccan Dirhams Only"
+ },
+ {
+  "amount": "0.05",
+  "code": "MAD",
+  "ar": "فقط خمسة سنتيمات لا غير",
+  "en": "Five Centimes Only"
+ },
+ {
+  "amount": "0.5",
+  "code": "MAD",
+  "ar": "فقط خمسون سنتيمًا لا غير",
+  "en": "Fifty Centimes Only"
+ },
+ {
+  "amount": "0.001",
+  "code": "MAD",
+  "ar": "فقط صفر درهم مغربي لا غير",
+  "en": "Zero Moroccan Dirhams Only"
+ },
+ {
+  "amount": "0.018",
+  "code": "MAD",
+  "ar": "فقط سنتيمان لا غير",
+  "en": "Two Centimes Only"
+ },
+ {
+  "amount": "13.13",
+  "code": "MAD",
+  "ar": "فقط ثلاثة عشر درهمًا مغربيًا وثلاثة عشر سنتيمًا لا غير",
+  "en": "Thirteen Moroccan Dirhams and Thirteen Centimes Only"
+ },
+ {
+  "amount": "21.21",
+  "code": "MAD",
+  "ar": "فقط واحد وعشرون درهمًا مغربيًا وواحد وعشرون سنتيمًا لا غير",
+  "en": "Twenty-One Moroccan Dirhams and Twenty-One Centimes Only"
+ },
+ {
+  "amount": "1202.900",
+  "code": "MAD",
+  "ar": "فقط ألف ومائتان واثنان درهم مغربي وتسعون سنتيمًا لا غير",
+  "en": "One Thousand Two Hundred Two Moroccan Dirhams and Ninety Centimes Only"
+ },
+ {
+  "amount": "987654321098.765",
+  "code": "MAD",
+  "ar": "فقط تسعمائة وسبعة وثمانون مليارًا وستمائة وأربعة وخمسون مليونًا وثلاثمائة وواحد وعشرون ألفًا وثمانية وتسعون درهمًا مغربيًا وسبعة وسبعون سنتيمًا لا غير",
+  "en": "Nine Hundred Eighty-Seven Billion Six Hundred Fifty-Four Million Three Hundred Twenty-One Thousand Ninety-Eight Moroccan Dirhams and Seventy-Seven Centimes Only"
+ },
+ {
+  "amount": "999999999999.99",
+  "code": "MAD",
+  "ar": "فقط تسعمائة وتسعة وتسعون مليارًا وتسعمائة وتسعة وتسعون مليونًا وتسعمائة وتسعة وتسعون ألفًا وتسعمائة وتسعة وتسعون درهمًا مغربيًا وتسعة وتسعون سنتيمًا لا غير",
+  "en": "Nine Hundred Ninety-Nine Billion Nine Hundred Ninety-Nine Million Nine Hundred Ninety-Nine Thousand Nine Hundred Ninety-Nine Moroccan Dirhams and Ninety-Nine Centimes Only"
+ },
+ {
+  "amount": "0",
+  "code": "TND",
+  "ar": "فقط صفر دينار تونسي لا غير",
+  "en": "Zero Tunisian Dinars Only"
+ },
+ {
+  "amount": "1",
+  "code": "TND",
+  "ar": "فقط دينار تونسي واحد لا غير",
+  "en": "One Tunisian Dinar Only"
+ },
+ {
+  "amount": "2",
+  "code": "TND",
+  "ar": "فقط ديناران تونسيان لا غير",
+  "en": "Two Tunisian Dinars Only"
+ },
+ {
+  "amount": "3",
+  "code": "TND",
+  "ar": "فقط ثلاثة دنانير تونسية لا غير",
+  "en": "Three Tunisian Dinars Only"
+ },
+ {
+  "amount": "10",
+  "code": "TND",
+  "ar": "فقط عشرة دنانير تونسية لا غير",
+  "en": "Ten Tunisian Dinars Only"
+ },
+ {
+  "amount": "11",
+  "code": "TND",
+  "ar": "فقط أحد عشر دينارًا تونسيًا لا غير",
+  "en": "Eleven Tunisian Dinars Only"
+ },
+ {
+  "amount": "12",
+  "code": "TND",
+  "ar": "فقط اثنا عشر دينارًا تونسيًا لا غير",
+  "en": "Twelve Tunisian Dinars Only"
+ },
+ {
+  "amount": "13",
+  "code": "TND",
+  "ar": "فقط ثلاثة عشر دينارًا تونسيًا لا غير",
+  "en": "Thirteen Tunisian Dinars Only"
+ },
+ {
+  "amount": "18",
+  "code": "TND",
+  "ar": "فقط ثمانية عشر دينارًا تونسيًا لا غير",
+  "en": "Eighteen Tunisian Dinars Only"
+ },
+ {
+  "amount": "21",
+  "code": "TND",
+  "ar": "فقط واحد وعشرون دينارًا تونسيًا لا غير",
+  "en": "Twenty-One Tunisian Dinars Only"
+ },
+ {
+  "amount": "22",
+  "code": "TND",
+  "ar": "فقط اثنان وعشرون دينارًا تونسيًا لا غير",
+  "en": "Twenty-Two Tunisian Dinars Only"
+ },
+ {
+  "amount": "99",
+  "code": "TND",
+  "ar": "فقط تسعة وتسعون دينارًا تونسيًا لا غير",
+  "en": "Ninety-Nine Tunisian Dinars Only"
+ },
+ {
+  "amount": "100",
+  "code": "TND",
+  "ar": "فقط مائة دينار تونسي لا غير",
+  "en": "One Hundred Tunisian Dinars Only"
+ },
+ {
+  "amount": "101",
+  "code": "TND",
+  "ar": "فقط مائة وواحد دينار تونسي لا غير",
+  "en": "One Hundred One Tunisian Dinars Only"
+ },
+ {
+  "amount": "102",
+  "code": "TND",
+  "ar": "فقط مائة واثنان دينار تونسي لا غير",
+  "en": "One Hundred Two Tunisian Dinars Only"
+ },
+ {
+  "amount": "200",
+  "code": "TND",
+  "ar": "فقط مائتا دينار تونسي لا غير",
+  "en": "Two Hundred Tunisian Dinars Only"
+ },
+ {
+  "amount": "300",
+  "code": "TND",
+  "ar": "فقط ثلاثمائة دينار تونسي لا غير",
+  "en": "Three Hundred Tunisian Dinars Only"
+ },
+ {
+  "amount": "1000",
+  "code": "TND",
+  "ar": "فقط ألف دينار تونسي لا غير",
+  "en": "One Thousand Tunisian Dinars Only"
+ },
+ {
+  "amount": "1002",
+  "code": "TND",
+  "ar": "فقط ألف واثنان دينار تونسي لا غير",
+  "en": "One Thousand Two Tunisian Dinars Only"
+ },
+ {
+  "amount": "2000",
+  "code": "TND",
+  "ar": "فقط ألفا دينار تونسي لا غير",
+  "en": "Two Thousand Tunisian Dinars Only"
+ },
+ {
+  "amount": "3000",
+  "code": "TND",
+  "ar": "فقط ثلاثة آلاف دينار تونسي لا غير",
+  "en": "Three Thousand Tunisian Dinars Only"
+ },
+ {
+  "amount": "11000",
+  "code": "TND",
+  "ar": "فقط أحد عشر ألف دينار تونسي لا غير",
+  "en": "Eleven Thousand Tunisian Dinars Only"
+ },
+ {
+  "amount": "13000",
+  "code": "TND",
+  "ar": "فقط ثلاثة عشر ألف دينار تونسي لا غير",
+  "en": "Thirteen Thousand Tunisian Dinars Only"
+ },
+ {
+  "amount": "100000",
+  "code": "TND",
+  "ar": "فقط مائة ألف دينار تونسي لا غير",
+  "en": "One Hundred Thousand Tunisian Dinars Only"
+ },
+ {
+  "amount": "200000",
+  "code": "TND",
+  "ar": "فقط مائتا ألف دينار تونسي لا غير",
+  "en": "Two Hundred Thousand Tunisian Dinars Only"
+ },
+ {
+  "amount": "250000",
+  "code": "TND",
+  "ar": "فقط مائتان وخمسون ألف دينار تونسي لا غير",
+  "en": "Two Hundred Fifty Thousand Tunisian Dinars Only"
+ },
+ {
+  "amount": "1000000",
+  "code": "TND",
+  "ar": "فقط مليون دينار تونسي لا غير",
+  "en": "One Million Tunisian Dinars Only"
+ },
+ {
+  "amount": "1002000",
+  "code": "TND",
+  "ar": "فقط مليون وألفا دينار تونسي لا غير",
+  "en": "One Million Two Thousand Tunisian Dinars Only"
+ },
+ {
+  "amount": "2000000",
+  "code": "TND",
+  "ar": "فقط مليونا دينار تونسي لا غير",
+  "en": "Two Million Tunisian Dinars Only"
+ },
+ {
+  "amount": "3250000.75",
+  "code": "TND",
+  "ar": "فقط ثلاثة ملايين ومائتان وخمسون ألف دينار تونسي وسبعمائة وخمسون مليمًا لا غير",
+  "en": "Three Million Two Hundred Fifty Thousand Tunisian Dinars and Seven Hundred Fifty Millimes Only"
+ },
+ {
+  "amount": "1150.50",
+  "code": "TND",
+  "ar": "فقط ألف ومائة وخمسون دينارًا تونسيًا وخمسمائة مليم لا غير",
+  "en": "One Thousand One Hundred Fifty Tunisian Dinars and Five Hundred Millimes Only"
+ },
+ {
+  "amount": "99.995",
+  "code": "TND",
+  "ar": "فقط تسعة وتسعون دينارًا تونسيًا وتسعمائة وخمسة وتسعون مليمًا لا غير",
+  "en": "Ninety-Nine Tunisian Dinars and Nine Hundred Ninety-Five Millimes Only"
+ },
+ {
+  "amount": "0.05",
+  "code": "TND",
+  "ar": "فقط خمسون مليمًا لا غير",
+  "en": "Fifty Millimes Only"
+ },
+ {
+  "amount": "0.5",
+  "code": "TND",
+  "ar": "فقط خمسمائة مليم لا غير",
+  "en": "Five Hundred Millimes Only"
+ },
+ {
+  "amount": "0.001",
+  "code": "TND",
+  "ar": "فقط مليم واحد لا غير",
+  "en": "One Millime Only"
+ },
+ {
+  "amount": "0.018",
+  "code": "TND",
+  "ar": "فقط ثمانية عشر مليمًا لا غير",
+  "en": "Eighteen Millimes Only"
+ },
+ {
+  "amount": "13.13",
+  "code": "TND",
+  "ar": "فقط ثلاثة عشر دينارًا تونسيًا ومائة وثلاثون مليمًا لا غير",
+  "en": "Thirteen Tunisian Dinars and One Hundred Thirty Millimes Only"
+ },
+ {
+  "amount": "21.21",
+  "code": "TND",
+  "ar": "فقط واحد وعشرون دينارًا تونسيًا ومائتان وعشرة مليمات لا غير",
+  "en": "Twenty-One Tunisian Dinars and Two Hundred Ten Millimes Only"
+ },
+ {
+  "amount": "1202.900",
+  "code": "TND",
+  "ar": "فقط ألف ومائتان واثنان دينار تونسي وتسعمائة مليم لا غير",
+  "en": "One Thousand Two Hundred Two Tunisian Dinars and Nine Hundred Millimes Only"
+ },
+ {
+  "amount": "987654321098.765",
+  "code": "TND",
+  "ar": "فقط تسعمائة وسبعة وثمانون مليارًا وستمائة وأربعة وخمسون مليونًا وثلاثمائة وواحد وعشرون ألفًا وثمانية وتسعون دينارًا تونسيًا وسبعمائة وخمسة وستون مليمًا لا غير",
+  "en": "Nine Hundred Eighty-Seven Billion Six Hundred Fifty-Four Million Three Hundred Twenty-One Thousand Ninety-Eight Tunisian Dinars and Seven Hundred Sixty-Five Millimes Only"
+ },
+ {
+  "amount": "999999999999.99",
+  "code": "TND",
+  "ar": "فقط تسعمائة وتسعة وتسعون مليارًا وتسعمائة وتسعة وتسعون مليونًا وتسعمائة وتسعة وتسعون ألفًا وتسعمائة وتسعة وتسعون دينارًا تونسيًا وتسعمائة وتسعون مليمًا لا غير",
+  "en": "Nine Hundred Ninety-Nine Billion Nine Hundred Ninety-Nine Million Nine Hundred Ninety-Nine Thousand Nine Hundred Ninety-Nine Tunisian Dinars and Nine Hundred Ninety Millimes Only"
+ }
+]

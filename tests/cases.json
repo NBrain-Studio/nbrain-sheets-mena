@@ -1,0 +1,63 @@
+{
+ "qr": [
+  {
+   "args": [
+    "منظومة إن برين",
+    "300123456789003",
+    "2026-12-06T01:45:00Z",
+    "1150",
+    "150"
+   ],
+   "expected": "ARrZhdmG2LjZiNmF2Kkg2KXZhiDYqNix2YrZhgIPMzAwMTIzNDU2Nzg5MDAzAxQyMDI2LTEyLTA2VDAxOjQ1OjAwWgQHMTE1MC4wMAUGMTUwLjAw"
+  },
+  {
+   "args": [
+    "Bobs Records",
+    "310122393500003",
+    "2022-04-25T15:30:00Z",
+    1000.005,
+    150.004
+   ],
+   "expected": "AQxCb2JzIFJlY29yZHMCDzMxMDEyMjM5MzUwMDAwMwMUMjAyMi0wNC0yNVQxNTozMDowMFoEBzEwMDAuMDEFBjE1MC4wMA=="
+  }
+ ],
+ "vat": [
+  {
+   "args": [
+    1000,
+    "SA"
+   ],
+   "expected": 150
+  },
+  {
+   "args": [
+    200,
+    "BH"
+   ],
+   "expected": 20
+  },
+  {
+   "args": [
+    "99.99",
+    "EG"
+   ],
+   "expected": 14
+  },
+  {
+   "args": [
+    "333.333",
+    "TN"
+   ],
+   "expected": 63.333
+  }
+ ],
+ "iban_valid": [
+  "SA0380000000608010167519",
+  "AE300330000000012345678",
+  "EG400003004050000000012345678"
+ ],
+ "iban_invalid": [
+  "SA0380000000608010167510",
+  "SA12"
+ ]
+}
